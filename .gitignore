@@ -81,7 +81,6 @@ target/
 celerybeat-schedule
 
 # dotenv
-.env
 
 # virtualenv
 venv/
@@ -107,3 +106,5 @@ media/courts/*
 logs/*
 
 workingdir
+config.bat
+node_modules
